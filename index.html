@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Digital Garden</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <h1>🌱 Digital Garden</h1>
+
+  <input id="search" placeholder="Search..." />
+
+  <div>
+    <button id="toggle-dark">🌙</button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside id="sidebar">
+    <h3>Tags</h3>
+    <div id="tags"></div>
+  </aside>
+
+  <main id="main">
+    <div id="notes"></div>
+    <div id="note-view" class="hidden"></div>
+  </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
