@@ -1,0 +1,78 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: #f8f9fb;
+  color: #222;
+  transition: 0.3s;
+}
+
+.dark {
+  background: #121212;
+  color: #eee;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: #111;
+  color: white;
+}
+
+.layout {
+  display: flex;
+}
+
+aside {
+  width: 220px;
+  padding: 1rem;
+  border-right: 1px solid #ddd;
+}
+
+main {
+  flex: 1;
+  padding: 2rem;
+}
+
+.note-card {
+  background: white;
+  padding: 1rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.note-card:hover {
+  transform: translateY(-3px);
+}
+
+.dark .note-card {
+  background: #1f1f1f;
+}
+
+.tag {
+  display: inline-block;
+  background: #ddd;
+  padding: 3px 8px;
+  border-radius: 10px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none;
+}
+
+#note-view {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
